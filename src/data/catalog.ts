@@ -1,3 +1,10 @@
+import heroFloralStudio from '../assets/images/hero_floral_studio_1798727546216.jpg';
+import studioWorktable from '../assets/images/studio_worktable_1798727549948.jpg';
+import productWhiteRanunculus from '../assets/images/product_white_ranunculus_1798727548389.jpg';
+import productGardenRoses from '../assets/images/product_garden_roses_1798727548546.jpg';
+import productPlumCenterpiece from '../assets/images/product_plum_centerpiece_1798727548721.jpg';
+import productDriedLunaria from '../assets/images/product_dried_lunaria_1798727548442.jpg';
+
 export type CategoryId = 'all' | 'bouquets' | 'centerpieces' | 'dried';
 
 export interface ProductVariant {
@@ -47,12 +54,12 @@ export interface CartItem {
 }
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_floral_studio_1798727546216.jpg',
+  src: heroFloralStudio,
   alt: 'Sculptural arrangement of white ranunculus, garden roses, eucalyptus, and dark hellebores in a matte stoneware vessel on a weathered oak studio table',
 };
 
 export const STORY_IMAGE = {
-  src: '/src/assets/images/studio_worktable_1798727549948.jpg',
+  src: studioWorktable,
   alt: 'Florist timber worktable with blackened steel shears, linen ribbon spools, glass vases, and galvanized buckets of fresh white seasonal blooms',
 };
 
@@ -75,7 +82,7 @@ export const PRODUCTS: FloralProduct[] = [
     basePrice: 78,
     stemCount: 18,
     availability: 'Available today',
-    image: '/src/assets/images/product_white_ranunculus_1798727548389.jpg',
+    image: productWhiteRanunculus,
     imageAlt: 'Hand-tied bouquet of white ranunculus, ivory sweet peas, narcissus, and olive branches wrapped in natural linen paper',
     shortDescription: 'Crisp white ranunculus, fragrant narcissus, sweet peas, and olive branches wrapped in raw linen.',
     longDescription: 'Cut at first light and gathered loosely in our signature unbleached linen wrap. Delicate layers of papery white ranunculus sit beside lightly scented paperwhite narcissus and trailing silver-green olive.',
@@ -100,7 +107,7 @@ export const PRODUCTS: FloralProduct[] = [
     basePrice: 96,
     stemCount: 22,
     availability: 'Available today',
-    image: '/src/assets/images/product_garden_roses_1798727548546.jpg',
+    image: productGardenRoses,
     imageAlt: 'Blush-ivory English garden roses, pale lisianthus, jasmine vine, and dusty miller in a matte alabaster ceramic pitcher',
     shortDescription: 'Fragrant blush-ivory English garden roses, lisianthus, jasmine vine, and soft dusty miller.',
     longDescription: 'Composed for scent and quiet movement. Fully opening garden roses form the heart of this arrangement, surrounded by velvety dusty miller leaves, airy lisianthus, and wild jasmine tendrils.',
@@ -125,7 +132,7 @@ export const PRODUCTS: FloralProduct[] = [
     basePrice: 138,
     stemCount: 24,
     availability: 'Limited daily batch',
-    image: '/src/assets/images/product_plum_centerpiece_1798727548721.jpg',
+    image: productPlumCenterpiece,
     imageAlt: 'Low architectural dining centerpiece of deep burgundy scabiosa, plum hellebores, cream astrantia, and fern fronds in a matte charcoal stoneware bowl',
     shortDescription: 'Burgundy scabiosa, dusky plum hellebores, cream astrantia, and woodland fern in a charcoal bowl.',
     longDescription: 'Designed low enough for uninterrupted conversation across the dining table. Conditioned inside a reusable pin-frog stoneware compote without floral foam, allowing stems to arch gracefully on every side.',
@@ -150,7 +157,7 @@ export const PRODUCTS: FloralProduct[] = [
     basePrice: 88,
     stemCount: 16,
     availability: 'Ships nationwide',
-    image: '/src/assets/images/product_dried_lunaria_1798727548442.jpg',
+    image: productDriedLunaria,
     imageAlt: 'Sculptural dried arrangement of translucent lunaria honesty discs, bleached amaranthus, preserved eucalyptus, and dried poppy pods in a gray stoneware cylinder',
     shortDescription: 'Translucent lunaria honesty pods, bleached amaranthus, preserved eucalyptus, and ivory poppy heads.',
     longDescription: 'Air-dried over three weeks in our mezzanine rafters to hold their papery sheen and quiet silhouette for years. A lasting centerpiece for shelves, entry consoles, or sunlit corners without watering.',
